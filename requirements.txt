@@ -1,0 +1,6 @@
+torch==2.5.1
+transformers==4.57.1
+accelerate==1.11.0
+numpy
+ipykernel
+ipywidgets

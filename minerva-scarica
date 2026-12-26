@@ -1,0 +1,3 @@
+#!/bin/bash
+# Scarica in anticipo i pesi (15 GB) nello spazio personale.
+exec /opt/minerva/venv/bin/python /opt/minerva/minerva.py --scarica

@@ -1,0 +1,8 @@
+Minerva 7B su UniNuvola
+Copyright 2026 Valentina Franzoni, EMORE Lab, Università degli Studi di Perugia
+
+Ricetta dell'immagine e programma di avvio.
+
+Il modello è di Sapienza NLP (Sapienza Università di Roma), licenza Apache 2.0.
+I pesi non sono inclusi: si scaricano da
+https://huggingface.co/sapienzanlp/Minerva-7B-instruct-v1.0
